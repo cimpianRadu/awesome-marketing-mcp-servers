@@ -106,6 +106,7 @@ Generated from the [vibe-market.ing MCP directory](https://vibe-market.ing/mcps)
   Official Remotion MCP. Your AI editor gets full Remotion docs context, so it writes correct code for programmatic video with React.
   [Setup, tool list and write access →](https://vibe-market.ing/mcps/remotion-mcp)
 
+- [Storra for Brands](https://mcp.getstorra.com/brands?src=cimpianradu-awesome-marketing-mcp-server) - Find real charity stories a brand could fund as a cause-marketing campaign. Read-only, no sign-in.
 - **[Webflow MCP Server](https://github.com/webflow/mcp-server)** ☁️ 🆓 140⭐
   Webflow runs an official MCP server at https://mcp.webflow.com/mcp. It's in Claude's connectors directory and ChatGPT's app directory, and Claude Code, Cursor, Windsurf and Codex can add it by URL.
   [Setup, tool list and write access →](https://vibe-market.ing/mcps/webflow-mcp)
