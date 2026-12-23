@@ -130,6 +130,10 @@ Generated from the [vibe-market.ing MCP directory](https://vibe-market.ing/mcps)
 
 ## Design
 
+- **[MartLLM MCP Server](https://martllm.com/docs/mcp)** ☁️ 💵
+  Hosted remote server at https://api.martllm.com/mcp. Reads a product or store page into structured JSON (name, price, description, up to 12 images), then renders packshots, lifestyle edits and ad video over one endpoint. Paid, prepaid from $5, each call quoted with a cost ceiling.
+  [Setup and tool list →](https://martllm.com/docs/mcp)
+
 - **[Canva MCP Server](https://www.canva.dev/docs/apps/mcp/)** ☁️ 🧩
   Canva ships its own MCP server, hosted at https://mcp.canva.com/mcp. Canva calls it the AI Connector.
   [Setup, tool list and write access →](https://vibe-market.ing/mcps/canva-mcp)
