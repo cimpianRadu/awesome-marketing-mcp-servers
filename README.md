@@ -22,7 +22,7 @@ Generated from the [vibe-market.ing MCP directory](https://vibe-market.ing/mcps)
 - [Analytics](#analytics) (2)
 - [Automation](#automation) (3)
 - [Content & CMS](#content--cms) (12)
-- [CRM](#crm) (2)
+- [CRM](#crm) (3)
 - [Design](#design) (1)
 - [E-commerce](#e-commerce) (2)
 - [Email](#email) (3)
@@ -119,6 +119,10 @@ Generated from the [vibe-market.ing MCP directory](https://vibe-market.ing/mcps)
   [Setup, tool list and write access →](https://vibe-market.ing/mcps/youtube-mcp)
 
 ## CRM
+
+- **[Autotouch AI MCP Server](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** ☁️ 🧩
+  Official hosted Streamable HTTP MCP server at `https://app.autotouch.ai/api/connected-apps/mcp` (OAuth 2.1, dynamic client registration). Connects Claude, ChatGPT, and Cursor to Research Tables, 5-provider enrichment, multichannel sequences, tasks, and 2-way Attio/HubSpot sync.
+  [GitHub MCP companion repo →](https://github.com/Autotouch-AI/autotouch-mcp)
 
 - **[HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** ☁️ 🆓
   HubSpot runs two official MCP servers. The remote one at https://mcp.hubspot.com is the one marketers want.
